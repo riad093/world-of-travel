@@ -23,7 +23,7 @@ const AGENCY = {
   apiUrl: "",
   // Code d'accès du tableau de bord en mode démo (sans serveur).
   // En mode serveur, le mot de passe est défini dans api/config.php.
-  adminDemoCode: "wot2027"
+  adminDemoCode: "melissa2004"
 };
 
 const CATEGORIES = {
